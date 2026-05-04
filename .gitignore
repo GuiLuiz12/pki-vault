@@ -1,0 +1,4 @@
+certs/
+out/
+.vault-token
+.DS_Store
